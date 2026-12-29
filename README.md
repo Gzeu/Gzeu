@@ -6,8 +6,9 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=&animation=fadeIn" width="100%"/>
 
 [![GitHub followers](https://img.shields.io/github/followers/Gzeu?style=for-the-badge&logo=github&color=0D1117&labelColor=00C9FF&logoColor=white)](https://github.com/Gzeu?tab=followers)
-[![Repos](https://img.shields.io/badge/Public%20Repos-150+-blue?style=for-the-badge&logo=github&color=0D1117&labelColor=3178C6)](https://github.com/Gzeu?tab=repositories)
-[![Contributions](https://img.shields.io/badge/Contributions%20(12mo)-4300+-orange?style=for-the-badge&color=0D1117&labelColor=FF6B35)](https://github.com/Gzeu)
+[![Public Repos](https://img.shields.io/github/repo-count/Gzeu?style=for-the-badge&logo=github&color=0D1117&labelColor=3178C6&logoColor=white)](https://github.com/Gzeu?tab=repositories)
+[![Stars](https://img.shields.io/github/stars/Gzeu?style=for-the-badge&logo=github&color=0D1117&labelColor=F0C73C&logoColor=white)](https://github.com/Gzeu?tab=repositories)
+[![Contributions (12mo)](https://img.shields.io/github/contributions/Gzeu?style=for-the-badge&color=0D1117&labelColor=FF6B35)](https://github.com/Gzeu)
 
 </div>
 
@@ -23,22 +24,40 @@ I'm an **Independent Full-Stack & Blockchain Developer** based in **Bucharest, R
 - 🤖 **AI Agents** — Multi-agent orchestration, LLM-powered workflows, AI task escrow, on-chain agent economies
 - 🎮 **GameFi** — Play-to-earn platforms, NFT game mechanics, procedural world generation
 - 🌐 **Full-Stack dApps** — Next.js 14, TypeScript, NestJS, xPortal, GCP & Vercel
-- 🔐 **Security** — AES-256-GCM cryptographic tooling, audit logs, secure DevOps
+- 🔐 **Security & Tooling** — AES-256-GCM cryptographic tooling, audit logs, zero-dependency developer tools, CI hygiene
+
+---
+
+## 🧰 Open-Source Dev Tools
+
+Zero-dependency, tested tools with interactive browser workbenches and real screenshots:
+
+| [code-atlas](https://github.com/Gzeu/code-atlas) | [redact-logs](https://github.com/Gzeu/redact-logs) |
+|:---:|:---:|
+| [![code-atlas workbench](https://raw.githubusercontent.com/Gzeu/code-atlas/main/assets/screenshot-desktop.png)](https://gzeu.github.io/code-atlas/) | [![redact-logs workbench](https://raw.githubusercontent.com/Gzeu/redact-logs/main/assets/screenshot-desktop.png)](https://gzeu.github.io/redact-logs/) |
+| Static dependency graph, cycle detection, impact analysis & architecture rules for JS/TS/Python | Offline secret scrubber for logs — 19 token detectors, custom rules, zero data leaves the browser |
+| [Live demo](https://gzeu.github.io/code-atlas/) · [Repo](https://github.com/Gzeu/code-atlas) | [Live demo](https://gzeu.github.io/redact-logs/) · [Repo](https://github.com/Gzeu/redact-logs) |
+
+| [repo-context](https://github.com/Gzeu/repo-context) | [ci-lint](https://github.com/Gzeu/ci-lint) |
+|:---:|:---:|
+| [![repo-context workbench](https://raw.githubusercontent.com/Gzeu/repo-context/main/assets/screenshot-desktop.png)](https://gzeu.github.io/repo-context/) | [![ci-lint workbench](https://raw.githubusercontent.com/Gzeu/ci-lint/main/assets/screenshot-desktop.png)](https://github.com/Gzeu/ci-lint#readme) |
+| Compact Markdown/JSON repository context for AI agents — tree, scripts, CI, env, TODOs | Linter for GitHub Actions workflows and repo hygiene — 8 rules with fixes |
+| [Live demo](https://gzeu.github.io/repo-context/) · [Repo](https://github.com/Gzeu/repo-context) | [Repo & docs](https://github.com/Gzeu/ci-lint#readme) |
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Stack | Status |
-|--------|-------------|-------|--------|
-| [agentbazaar](https://github.com/Gzeu/agentbazaar) | Permissionless AI agent marketplace on MultiversX Supernova | TypeScript · Rust · MultiversX | 🟢 Active |
-| [ai-task-escrow-router](https://github.com/Gzeu/ai-task-escrow-router) | End-to-end escrow & settlement protocol for AI-mediated task execution | Rust · MultiversX | 🟢 Active |
-| [mx-agentic-commerce](https://github.com/Gzeu/mx-agentic-commerce) | Gamified agentic commerce (UCP/ACP/x402/MCP/AP2) with Rust smart contracts & xPortal | TypeScript · Rust | 🟢 Active |
-| [openclaw-hub](https://github.com/Gzeu/openclaw-hub) | Centralized AI agent discovery, economy & skill execution hub | TypeScript | 🟡 In Progress |
-| [guildmaster-io](https://github.com/Gzeu/guildmaster-io) | AI-powered DeFi intelligence & staking optimizer on GCP | TypeScript · Rust · GCP | 🟢 Production |
-| [crypto-arena](https://github.com/Gzeu/crypto-arena) | Autonomous multi-agent crypto trading simulation with on-chain leaderboard | Python · Base L2 | 🟡 Beta |
-| [vaultkey](https://github.com/Gzeu/vaultkey) | AES-256-GCM encrypted API key wallet — CLI + TUI + GUI, Argon2id, audit logs | Python | 🟢 Production |
-| [roblox-procedural-worlds](https://github.com/Gzeu/roblox-procedural-worlds) | Procedural world gen for Roblox — biomes, terrain, chunk-based (Luau) | Lua | 🟢 Active |
+| Project | Description | Stack |
+|--------|-------------|-------|
+| [agentbazaar](https://github.com/Gzeu/agentbazaar) | Permissionless AI agent marketplace on MultiversX Supernova | TypeScript · Rust · MultiversX |
+| [ai-task-escrow-router](https://github.com/Gzeu/ai-task-escrow-router) | End-to-end escrow & settlement protocol for AI-mediated task execution | Rust · MultiversX |
+| [mx-agentic-commerce](https://github.com/Gzeu/mx-agentic-commerce) | Gamified agentic commerce (UCP/ACP/x402/MCP/AP2) with Rust smart contracts & xPortal | TypeScript · Rust |
+| [openclaw-hub](https://github.com/Gzeu/openclaw-hub) | Centralized AI agent discovery, economy & skill execution hub | TypeScript |
+| [guildmaster-io](https://github.com/Gzeu/guildmaster-io) | AI-powered DeFi intelligence & staking optimizer on GCP | TypeScript · Rust · GCP |
+| [vaultkey](https://github.com/Gzeu/vaultkey) | AES-256-GCM encrypted API key wallet — CLI + TUI + GUI, Argon2id, audit logs | Python |
+| [perchance-ai-prompt-library](https://github.com/Gzeu/perchance-ai-prompt-library) | AI prompt generation toolkit with CLI, batch processing, web UI & analytics | TypeScript |
+| [roblox-procedural-worlds](https://github.com/Gzeu/roblox-procedural-worlds) | Procedural world generation for Roblox — biomes, terrain, chunk-based | Lua |
 
 ---
 
@@ -82,6 +101,7 @@ I'm an **Independent Full-Stack & Blockchain Developer** based in **Bucharest, R
 
 ## 📊 GitHub Stats
 
+[![Gzeu's contribution graph](https://ghchart.rshah.org/00C9FF/Gzeu)](https://github.com/Gzeu)
 
 <div align="center">
 
@@ -95,6 +115,7 @@ I'm an **Independent Full-Stack & Blockchain Developer** based in **Bucharest, R
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-00C9FF?style=for-the-badge&logo=vercel&logoColor=white)](https://gzeu.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/george-pricop)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gzeu)
 [![MultiversX](https://img.shields.io/badge/MultiversX-23AC6F?style=for-the-badge&logo=multiversx&logoColor=white)](https://multiversx.com)
@@ -107,7 +128,7 @@ I'm an **Independent Full-Stack & Blockchain Developer** based in **Bucharest, R
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
 
-*“Building the infrastructure for the autonomous agent economy.”*
+*"Building the infrastructure for the autonomous agent economy."*
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Gzeu&color=00C9FF&style=for-the-badge&label=Profile+Views)
 
