@@ -50,14 +50,11 @@ Zero-dependency, tested tools with interactive browser workbenches and real scre
 
 | Project | Description | Stack |
 |--------|-------------|-------|
-| [agentbazaar](https://github.com/Gzeu/agentbazaar) | Permissionless AI agent marketplace on MultiversX Supernova | TypeScript · Rust · MultiversX |
-| [ai-task-escrow-router](https://github.com/Gzeu/ai-task-escrow-router) | End-to-end escrow & settlement protocol for AI-mediated task execution | Rust · MultiversX |
 | [mx-agentic-commerce](https://github.com/Gzeu/mx-agentic-commerce) | Gamified agentic commerce (UCP/ACP/x402/MCP/AP2) with Rust smart contracts & xPortal | TypeScript · Rust |
 | [openclaw-hub](https://github.com/Gzeu/openclaw-hub) | Centralized AI agent discovery, economy & skill execution hub | TypeScript |
 | [guildmaster-io](https://github.com/Gzeu/guildmaster-io) | AI-powered DeFi intelligence & staking optimizer on GCP | TypeScript · Rust · GCP |
-| [vaultkey](https://github.com/Gzeu/vaultkey) | AES-256-GCM encrypted API key wallet — CLI + TUI + GUI, Argon2id, audit logs | Python |
+| [crypto-arena](https://github.com/Gzeu/crypto-arena) | Autonomous multi-agent crypto trading simulation with on-chain leaderboard | Python · Solidity |
 | [perchance-ai-prompt-library](https://github.com/Gzeu/perchance-ai-prompt-library) | AI prompt generation toolkit with CLI, batch processing, web UI & analytics | TypeScript |
-| [roblox-procedural-worlds](https://github.com/Gzeu/roblox-procedural-worlds) | Procedural world generation for Roblox — biomes, terrain, chunk-based | Lua |
 
 ---
 
